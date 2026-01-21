@@ -1,16 +1,10 @@
-# React + Vite
+# Study-Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Keeping track of the syllabus that you've completed while preparing for exams acts as motivation to complete the rest of the syllabus.
+So,I built this minimalist study-tracker website where I can actively check the portions that I've covered and how much is yet to be covered.
 
-Currently, two official plugins are available:
+## Deployed URL
+(https://study-tracker-seven-rosy.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="1920" height="1032" alt="Screenshot (76)" src="https://github.com/user-attachments/assets/bd4f4266-4adf-4e65-a3bb-b9ba77c5d009" />
