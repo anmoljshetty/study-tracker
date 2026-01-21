@@ -1,0 +1,134 @@
+:root {
+  --bg-color: #0f172a; /* Deep navy background */
+  --card-bg: #1e293b; /* Slightly lighter navy for cards */
+  --text-main: #f8fafc; /* Bright off-white */
+  --text-muted: #94a3b8; /* Muted blue-grey */
+  --accent-done: #10b981; /* Emerald green */
+  --accent-pending: #334155; /* Slate for empty state */
+  --border-color: #334155;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 40px;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+p {
+  text-align: center;
+  font-weight: 300;
+  letter-spacing: 3px;
+  margin-bottom: 50px;
+  color: var(--text-main);
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.subject-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 20px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--text-muted);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.subject-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+  display: block;
+}
+
+.subject-code {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.subject-date {
+  font-size: 0.75rem;
+  background: #334155;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #cbd5e1;
+}
+
+.progress-container {
+  width: 100%;
+  height: 6px;
+  background: #0f172a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--accent-done);
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.module-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.module-item {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--accent-pending);
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.module-item.done {
+  background-color: var(--accent-done);
+  color: #064e3b;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.3);
+}
+
+.status-text {
+  font-size: 0.7rem;
+  text-align: right;
+  color: var(--text-muted);
+  margin: 0;
+}
